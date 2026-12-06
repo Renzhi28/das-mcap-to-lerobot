@@ -1,0 +1,9 @@
+include LICENSE THIRD_PARTY_NOTICES.md README.md run.sh .gitignore
+recursive-include tests *.py
+prune .local
+prune .venv
+prune .validation-v21
+prune outputs
+prune dist
+prune build
+global-exclude __pycache__ *.py[cod] *.mcap *.mp4 *.parquet *.log
